@@ -1,0 +1,93 @@
+  <!DOCTYPE html>
+<html>
+<head>
+<title> Bohemian Rhapsody </title>
+<style>
+  
+		body{
+			background-color: #b300b3;
+			font-family: italic;
+		}
+		
+		h1{ 
+			color: #ffcc00;
+			background-color: #cc00cc;
+			text-align: center;
+		}
+		
+		p{
+			color: #ffcc00
+			background-color: #cc00cc;
+		}
+			
+		img.MoviePoster{
+			width: 250px;
+			height: 375px;
+			display: block;
+            		margin-left: auto;
+            		margin-right: auto;
+            		border-style: double;
+            		border-width: 15px;
+            		border-color: #cc00cc;
+		}
+		
+		iframe{
+		        height: 600px;
+		        width: 1200px;
+		        border-color: #cc00cc; 
+		        border-style: double; 
+		        border-width: 15px;
+		}  
+		 #img2{ height:200px; } td{ font-size:30px;}
+		td{ color: #ffcc00;
+			background-color: #cc00cc;
+			text-align: center;}
+</style>
+</head>
+<body>
+<body id="bd">
+<center><h1> Bohemian Rhapsody<h1></center>
+<center><img src= "https://fanart.tv/fanart/movies/424694/movieposter/bohemian-rhapsody-5c40f959d5ea2.jpg" id= "img1"></img></center>
+<center><iframe src= "https://www.bing.com/videos/search?view=detail&mid=2F6285A7FE1CC2877A3C2F6285A7FE1CC2877A3C&q=Bohemian+Rhapsody+trailor&shtp=GetUrl&shid=b2ce9ca9-1fa8-4fe7-91c0-4bd7d72b7da5&shtk=Qm9oZW1pYW4gUmhhcHNvZHkgfCBPZmZpY2lhbCBUcmFpbGVyIFtIRF0gfCAyMHRoIENlbnR1cnkgRk9Y&shdk=Tm93IE9uIERpZ2l0YWw6IGh0dHBzOi8vZm94LmNvLzJSMVM5VzUgTm93IE9uIEJsdS1yYXkgXHUwMDI2IERWRDogaHR0cDovL2JpdC5seS9Cb2hlbVJoYXBzb2R5IEJvaGVtaWFuIFJoYXBzb2R5IGlzIGEgZm9vdC1zdG9tcGluZyBjZWxlYnJhdGlvbiBvZiBRdWVlbiwgdGhlaXIgbXVzaWMgYW5kIHRoZWlyIGV4dHJhb3JkaW5hcnkgbGVhZCBzaW5nZXIgRnJlZGRpZSBNZXJjdXJ5LiBGcmVkZGllIGRlZmllZCBzdGVyZW90eXBlcyBhbmQgc2hhdHRlcmVkIGNvbnZlbnRpb24gdG8gYmVjb21lIG9uZSBvZiB0aGUgbW9zdCBiZWxvdmVkIGVudGVydGFpbmVycyBvbiB0aGUgcGxhbmV0LiBUaGUgZmlsbSAuLi4%3D&shhk=1UB3nbzrUwRg6ACyP8ylrP2fWuVtafWFvjg4As%2FdtQ8%3D&form=VDSHOT&shth=OSH.DjFJtt7b5oX4QI2jyPgszw"></iframe></center>
+<center><table border="6"></center>
+<thead>
+<tr>
+<th> Actors </th>
+<th> Roles </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img src="https://www.unilad.co.uk/wp-content/uploads/2017/09/PA-31634753-resize.jpg" id="img2">Rami Malek</td></img>
+<td> Freddie Mercury </td>
+</tr>
+<tr>
+<td><img src="https://www.buro247.sg/thumb/670x830_0/images/beauty/lucy-boynton-chantecaille-buro247-CA.jpg" id="img2">Lucy Boynton</img></td>
+<td>Mary Austin</td>
+</tr>
+<tr>
+<td> <img src="https://images.fandango.com/ImageRenderer/0/0/redesign/static/img/default_poster.png/0/images/masterrepository/performer%20images/p677157/GwilynLee.jpg" id="img2">
+</img>Gwilym Lee</td>
+<td> Brian May </td>
+</tr>
+<tr>
+<td><img src="https://www.hollywoodinsider.com/wp-content/uploads/2019/04/Ben-Hardy-SAG-Awards-2019.jpg" id="img2"> </img> Ben Hardy</td>
+<td> Roger Taylor</td>
+</tr>
+<tr>
+<td> <img src="https://superstarsbio.com/wp-content/uploads/2019/09/joseph-mazzello-hight.jpg" id="img2"> </img>Joseph Mazzello</td>
+<td> John Deacon </td>
+</tr>
+<tr>
+<td> <img src="https://healthyceleb.com/wp-content/uploads/2019/01/Allen-Leech-at-the-UK-film-premiere-of-The-Adventures-of-Tintin-The-Secret-of-the-Unicorn-in-October-2011.jpg" id="img2"></img>	Allen Leech</td>
+
+<td>Paul Prenter</td>
+</tr>
+<tr>
+<td> <img src="https://th.bing.com/th/id/Rea35f335c3c6594c7eddb30f37f94fff?rik=%2bTSgRoWr1Kp%2fmg&riu=http%3a%2f%2fwww.unitedagents.co.uk%2fsites%2fdefault%2ffiles%2fthumbnails%2fimage%2ftom-hollander.jpg&ehk=NPPJ6XSX%2bZfr1Gz%2fGcl4cwFyWvDxaqqnAnrh9wHyBfA%3d&risl=&pid=ImgRaw" id= "img2">
+</img> Tom Hollander</td>
+<td> 	Jim Beach</td>
+</tr>
+</table>
+</body>
+</html>
