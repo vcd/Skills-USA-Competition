@@ -35,7 +35,6 @@ index.html          Central page linking every team's site
 YYYY/               One folder per competition year
   <team-name>/      One folder per team: their site, images, and report (.docx)
   *-Prompt.pdf      That year's prompt, where saved
-  Judging-*         Score sheets, where saved
 ```
 
 | Year | Team sites | Also in the folder |
@@ -43,12 +42,12 @@ YYYY/               One folder per competition year
 | [2015](2015/) | 6 | Year page with scorecard link, scorecard spreadsheet |
 | [2016](2016/) | none | Prompt, judging report, results |
 | [2017](2017/) | none | Prompt |
-| [2018](2018/) | 6 | Prompt, judging report card |
-| [2019](2019/) | 6 | Team reports, judging report card |
-| [2020](2020/) | 3 | Regional score report card |
-| [2021](2021/) | 4 | Judging report card and exports |
+| [2018](2018/) | 6 | Prompt |
+| [2019](2019/) | 6 | Team reports |
+| [2020](2020/) | 3 | |
+| [2021](2021/) | 4 | Team report |
 | [2023](2023/) | 1 | |
-| [2024](2024/) | 1 | Organizer notes and source files |
+| [2024](2024/) | 1 | |
 | [2025](2025/) | 1 | |
 
 There was no competition entry archived for 2022.
@@ -58,7 +57,7 @@ There was no competition entry archived for 2022.
 1. Create a `YYYY/` folder and put each team in its own subfolder, for example `2026/smith-jones/`. Name the site's main page `index.html`.
 2. Make sure every page ends in `.html`. Pages saved as `.txt` or with no extension open as plain text, not as a website.
 3. Add the year to the year buttons and a new section of team cards in [`index.html`](index.html). Copy an existing year's section as a template.
-4. Leave out personal notes, student score sheets, and any SkillsUSA material marked confidential, because this repository is public.
+4. Leave out personal notes, student score sheets, and any SkillsUSA material marked confidential, because this repository is public. Add any such files you keep in the folder to [`.gitignore`](.gitignore).
 
 ## Known issues
 
