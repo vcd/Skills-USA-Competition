@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" href="Images/logo.png">
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/6c8e01facf.js" crossorigin="anonymous"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <body>
+        <header class="header-area">
+            <div class="header-container">
+                <div class="site-logo">
+                    <a href="{{ url_for ('index') }}"><img src="Images/logo.png" width='80px'alt=""></a>
+                </div>
+                <div class="mobile-nav">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <div class="site-nav-menu">
+                    <ul class="primary-menu">
+                        <li><a href="{{ url_for ('index') }}">Home</a></li>
+                        <li><a href="{{ url_for('.index', _anchor='exactlocation') }}">About</a></li>
+                        <li><a target="_blank" href="https://sps81-my.sharepoint.com/:p:/g/personal/miller3192_sps81_org/EV8TRqDQTsxPgVALKZkRwgEBh8IV_gGT9dn-_Y_jMxnTUw?e=GNlErZ">Resources</a></li>
+                        <li><a href="{{ url_for ('contact') }}">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </header>
+        <!-- <section id="hero-section"></section> -->
+        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    
+        <script>
+            $(document).ready(function(){
+            $(".mobile-nav i").click(function(){
+                $(".site-nav-menu").toggleClass("mobile-menu");
+            });
+        });
+        </script>
+        <!-- <div class="box" ></div> -->
+        <div class="background-image">
+            <div class="padding-type">
+                <div style="margin: auto;" class="typingEffect1">
+                    APOLLO 13
+                </div>
+                <div class="emolauren">
+                    Explore
+                </div>
+                <div class="thicc-claire">
+                    <i class="fa-solid fa-arrow-down"></i>
+                </div>
+            </div>
+        </div>
+    <div class="plot-container">
+        <div class="plot-item1">
+            <h1 class="plot-h1">Plot</h1>
+            <hr>
+                <p class="stinky-p">Apollo 13 is a 1995 American space docudrama film directed by Ron 
+                Howard and starring Tom Hanks, Kevin Bacon, Bill Paxton, Ed Harris, and Gary Sinise. 
+                The screenplay by William Broyles Jr. and Al Reinert dramatizes the aborted 1970 Apollo 
+                13 lunar mission and is an adaptation of the 1994 book Lost Moon: The Perilous Voyage of 
+                Apollo 13, by astronaut Jim Lovell and Jeffrey Kluger. The film depicts astronauts Lovell, 
+                Jack Swigert, and Fred Haise aboard Apollo 13 for America's fifth crewed mission to the Moon,
+                which was intended to be the third to land. En route, an on-board explosion deprives their 
+                spacecraft of much of its oxygen supply and electrical power, which forces NASA's flight 
+                controllers to abort the Moon landing mission and improvise scientific and mechanical 
+                solutions to get the three astronauts to Earth safely.</p>
+        </div>
+        <div class="plot-item2"><iframe width="400" height="222" src="https://www.youtube.com/embed/KtEIMC58sZo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+    </div>
+    <h1 class="plot-h1">Cast</h1>
+            <hr>
+        <div class="cast-container">
+            <div class="item-cast"><img src="static/tom.jpg" alt=""></div>
+            <div class="item-cast"><img src="" alt=""></div>
+            <div class="item-cast"><img src="" alt=""></div>
+            <div class="item-cast"><img src="" alt=""></div>
+            <div class="item-cast"><img src="" alt=""></div>
+            <div class="item-cast"><img src="" alt=""></div>
+            <div class="item-cast"><img src="" alt=""></div>
+        </div>
+    
+    
+
+        
+            
+    </body>
+</html>
