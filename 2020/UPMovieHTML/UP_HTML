@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Up</title>
+<link rel="stylesheet" href="Stylesheet.css">
+</head>
+<body>
+<h1 style="text-align:center;">Up</h1>
+
+
+<ul style="list-style-type:disc;">
+</ul>
+
+<table style="width:25%">
+<tr>
+<th><a href="https://www.fandango.com/up-in-disney-digital-3d-123550/movie-times"><i>Fandango</i></a></th>
+<th><a href="https://www.youtube.com/watch?v=ORFWdXl_zJ4"> <i>Up Trailer</i></a></th>
+<th><a href="https://www.imdb.com/title/tt1049413/?ref_=nv_sr_srsg_0"><i>IMDB</i></a></th>
+</tr>
+</table>
+
+<img src="UPCover.jpg" alt="UpCover" class="center"
+style="width:400px;height:500px;">
+
+<p style="color:white;">Little Carl Fredricksen is a dreamer who idolizes the adventurer Charles Muntz.
+ When he meets Ellie, who also worships Muntz, they become close friends. However Charles Muntz falls into disgrace,accused of forging the skeleton of the monster of Paradise Falls.
+ He travels in his blimp to South America to bring the monster back alive but is never seen again.
+ Eventually Carl grows up and marries Ellie. 
+ They promise each other that they will travel together to Paradise Falls and build a house there.
+ Many years later, Ellie dies and lonely Carl refuses to move from their home despite an offer from the owner of a construction company.
+ When Carl accidentally hits a worker who damaged his mailbox, he is sentenced to move to a retirement home.
+ However, he uses many balloons to float his house in order to travel to Paradise Falls. 
+ Adventure ensues.
+<br><b style="color:white;">Up</b> is a 2009 3d computer-animated comendy-drama. Made by Pixar Animation.</p>
+
+<ul style="color:white;">
+	<li>distributor: <i>Walt Disney</i> pictures, pixar</li>
+	<li>Directed by: peter Docter</li>
+	<li>Production companies:Pixar</li>
+	<li>Country:American</li>
+</ul>
+
+<ul style="color:white;">
+	<li>Directors: Pete Docter, Bob peterson (co-director)</li>
+	<li>writers: pete Docter (story by), Bob peterson</li>
+	<li>Stars: Edward Asner, Jordan Nagai, John Ratzenberger</li>
+</ul>
+
+</body>
+</html>

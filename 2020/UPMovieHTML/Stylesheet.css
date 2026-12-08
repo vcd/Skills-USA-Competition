@@ -1,0 +1,49 @@
+h1 {
+	color:ForestGreen;
+	}
+
+img {
+	align:center;
+	width:50px;
+	height:100px;
+	border-style: solid;
+	border-radius; 25px;
+}
+
+.center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%;
+}
+body {
+  background-image: url("https://i.pinimg.com/originals/d2/35/01/d2350155f30ad946907bcb7a730cfeca.jpg");
+}
+
+
+a:hover {
+  color: lightpink;
+}
+
+
+
+table {
+	border: 1px solid cyan;
+	padding:15px;
+	width: 100%;
+}
+
+p {
+	margin-top: 100px;
+	margin-bottom:25px;
+	margin-left:100px;
+	margin-right:100px;
+	
+}
+
+ul {
+	margin-top: 25px;
+	margin-bottom:0px;
+	margin-left:100px;
+	margin-right:100px;
+}
