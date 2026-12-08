@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>SkillsUSA Web Design Competition: All Years</title>
+	<style>
+		:root {
+			--ink: #1b1f24;
+			--muted: #5b6470;
+			--line: #dde1e6;
+			--card: #ffffff;
+			--bg: #f5f6f8;
+			--accent: #b3261e;
+			--note: #8a5a00;
+		}
+
+		* { box-sizing: border-box; }
+
+		body {
+			margin: 0;
+			font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+			color: var(--ink);
+			background: var(--bg);
+			line-height: 1.5;
+		}
+
+		header, main {
+			max-width: 960px;
+			margin: 0 auto;
+			padding: 0 1.25rem;
+		}
+
+		header { padding-top: 2.5rem; }
+
+		h1 { margin: 0 0 .25rem; font-size: 2rem; }
+
+		.lede { margin: 0 0 1rem; color: var(--muted); }
+
+		nav.years {
+			display: flex;
+			flex-wrap: wrap;
+			gap: .5rem;
+			margin: 1rem 0 2rem;
+		}
+
+		nav.years a {
+			padding: .3rem .75rem;
+			border: 1px solid var(--line);
+			border-radius: 999px;
+			background: var(--card);
+			color: var(--ink);
+			text-decoration: none;
+			font-weight: 600;
+		}
+
+		nav.years a:hover { border-color: var(--accent); color: var(--accent); }
+
+		section { margin-bottom: 2.5rem; scroll-margin-top: 1rem; }
+
+		section h2 {
+			display: flex;
+			align-items: baseline;
+			gap: .75rem;
+			margin: 0 0 .75rem;
+			padding-bottom: .4rem;
+			border-bottom: 2px solid var(--ink);
+			font-size: 1.5rem;
+		}
+
+		section h2 small { font-size: .9rem; font-weight: 400; color: var(--muted); }
+
+		ul.teams {
+			list-style: none;
+			margin: 0;
+			padding: 0;
+			display: grid;
+			grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+			gap: .75rem;
+		}
+
+		ul.teams li a {
+			display: block;
+			height: 100%;
+			padding: .8rem 1rem;
+			background: var(--card);
+			border: 1px solid var(--line);
+			border-radius: 8px;
+			color: var(--ink);
+			text-decoration: none;
+		}
+
+		ul.teams li a:hover { border-color: var(--accent); }
+
+		.team { display: block; font-weight: 600; }
+		.topic { display: block; color: var(--muted); font-size: .92rem; }
+		.flag { display: block; margin-top: .3rem; color: var(--note); font-size: .8rem; }
+
+		.docs { margin: .75rem 0 0; font-size: .9rem; color: var(--muted); }
+		.docs a { color: var(--muted); }
+		.empty { margin: 0; color: var(--muted); font-style: italic; }
+
+		footer { max-width: 960px; margin: 0 auto; padding: 1rem 1.25rem 3rem; color: var(--muted); font-size: .85rem; }
+	</style>
+</head>
+<body>
+
+<header>
+	<h1>SkillsUSA Web Design Competition</h1>
+	<p class="lede">Every team's website from every year. Click a team to open their site.</p>
+	<nav class="years" aria-label="Jump to year">
+		<a href="#y2015">2015</a>
+		<a href="#y2016">2016</a>
+		<a href="#y2017">2017</a>
+		<a href="#y2018">2018</a>
+		<a href="#y2019">2019</a>
+		<a href="#y2020">2020</a>
+		<a href="#y2021">2021</a>
+		<a href="#y2023">2023</a>
+		<a href="#y2024">2024</a>
+		<a href="#y2025">2025</a>
+	</nav>
+</header>
+
+<main>
+
+	<section id="y2015">
+		<h2>2015 <small>Game Gurus game review site</small></h2>
+		<ul class="teams">
+			<li><a href="2015/anne-abby/index.html"><span class="team">Anne &amp; Abby</span><span class="topic">Game Gurus</span></a></li>
+			<li><a href="2015/howell-wrixon/Game_Guru_Main.html"><span class="team">Howell &amp; Wrixon</span><span class="topic">Game Gurus</span></a></li>
+			<li><a href="2015/keegan-alec/Home.html"><span class="team">Keegan &amp; Alec</span><span class="topic">Game Gurus</span></a></li>
+			<li><a href="2015/u25-hill/GameOfTheWeekHTML.html"><span class="team">J. Hill &amp; J. Erb (u25)</span><span class="topic">Game Gurus</span></a></li>
+			<li><a href="2015/u28-stokes/index.html"><span class="team">Stokes (u28)</span><span class="topic">Game Gurus</span></a></li>
+			<li><a href="2015/u33-strauss/Home.html"><span class="team">Strauss (u33)</span><span class="topic">Game Gurus</span></a></li>
+		</ul>
+		<p class="docs"><a href="2015/index.html">2015 page with scorecard</a></p>
+	</section>
+
+	<section id="y2016">
+		<h2>2016</h2>
+		<p class="empty">No team websites archived for this year.</p>
+		<p class="docs">
+			<a href="2016/2016-Prompt.pdf">Prompt</a> ·
+			<a href="2016/Skills%20USA%20Web%20Design%20Results.pdf">Results</a> ·
+			<a href="2016/Skills%20USA%202016%20Web%20Design%20Judging.pdf">Judging</a>
+		</p>
+	</section>
+
+	<section id="y2017">
+		<h2>2017</h2>
+		<p class="empty">No team websites archived for this year.</p>
+		<p class="docs"><a href="2017/2017-Prompt.pdf">Prompt</a></p>
+	</section>
+
+	<section id="y2018">
+		<h2>2018 <small>Movie websites</small></h2>
+		<ul class="teams">
+			<li><a href="2018/Andrii%20Mynka/new%201.html"><span class="team">Andrii Mynka</span><span class="topic">God's Not Dead 2</span></a></li>
+			<li><a href="2018/Jacob-Jones-Marissa-Ribeiro/karatedog.html"><span class="team">Jacob Jones &amp; Marissa Ribeiro</span><span class="topic">Karate Dog</span></a></li>
+			<li><a href="2018/Joel%20Howell/Homepage2018.html"><span class="team">Joel Howell</span><span class="topic">Blade Runner</span></a></li>
+			<li><a href="2018/Matthew%20W%20%26%20Chace%20D./Kingsman%20USA%20web.html"><span class="team">Matthew W. &amp; Chace D.</span><span class="topic">Kingsman</span></a></li>
+			<li><a href="2018/SabrinaWang_TeahDimico/HowlsMovingCastle%20-%20Copy/Main.html"><span class="team">Sabrina Wang &amp; Teah Dimico</span><span class="topic">Howl's Moving Castle</span></a></li>
+			<li><a href="2018/Sofie%20Harris%20and%20Bella%20Campos/index.html"><span class="team">Sofie Harris &amp; Bella Campos</span><span class="topic">Stardust</span></a></li>
+		</ul>
+		<p class="docs"><a href="2018/2018-Prompt.pdf">Prompt</a></p>
+	</section>
+
+	<section id="y2019">
+		<h2>2019 <small>Movie websites</small></h2>
+		<ul class="teams">
+			<li><a href="2019/jailyn%20strauss%20and%20chasena%20brady/mulan%2020201.html"><span class="team">Jailyn Strauss &amp; Chasena Brady</span><span class="topic">Mulan (2020)</span></a></li>
+			<li><a href="2019/Wang_Dimico/website.html"><span class="team">Sabrina Wang &amp; Teah Dimico</span><span class="topic">Footloose</span></a></li>
+			<li><a href="2019/Trent_Gaines__Hannah_Foster/Index.html"><span class="team">Trent Gaines &amp; Hannah Foster</span><span class="topic">The Good, the Bad and the Ugly</span></a></li>
+			<li><a href="2019/Code/JurassicPark.html"><span class="team">Team unknown ("Code")</span><span class="topic">Jurassic Park</span></a></li>
+			<li><a href="2019/Website/Main.html"><span class="team">Team unknown ("Website")</span><span class="topic">iBoy</span></a></li>
+			<li><a href="2019/Website%202/new%201.html"><span class="team">Team unknown ("Website 2")</span><span class="topic">The Martian</span></a></li>
+		</ul>
+	</section>
+
+	<section id="y2020">
+		<h2>2020 <small>Movie websites</small></h2>
+		<ul class="teams">
+			<li><a href="2020/Matthew%20Wambold%20-%20Team-Whynot/Web%20Design%20HTML.html"><span class="team">Matthew Wambold (Team Whynot)</span><span class="topic">1917</span></a></li>
+			<li><a href="2020/Trent_Gaines__Hannah_Foster/Trent_Gaines__Hannah_Foster/Index.html"><span class="team">Trent Gaines &amp; Hannah Foster</span><span class="topic">The Proposal</span></a></li>
+			<li><a href="2020/UPMovieHTML/UP_HTML"><span class="team">Team IDK</span><span class="topic">Up</span><span class="flag">Page saved without .html, so it may open as plain text</span></a></li>
+		</ul>
+	</section>
+
+	<section id="y2021">
+		<h2>2021 <small>Movie websites</small></h2>
+		<ul class="teams">
+			<li><a href="2021/AnselJ%26CarlO/main.html"><span class="team">Ansel J. &amp; Carl O.</span><span class="topic">Home Alone</span></a></li>
+			<li><a href="2021/NotepadCOMP1/HTMLcomp1.html"><span class="team">Samantha Autrey &amp; Eliza Dawley</span><span class="topic">Mulan (live action)</span></a></li>
+			<li><a href="2021/SkillsUSA/Index.html"><span class="team">Hannah Foster &amp; Trent Gaines</span><span class="topic">The Grinch</span></a></li>
+			<li><a href="2021/Bohemian%20Rhapsody.txt"><span class="team">Penelope Zimmer &amp; Kendalynn Fisher</span><span class="topic">Bohemian Rhapsody</span><span class="flag">Page saved as .txt, so it opens as source code</span></a></li>
+		</ul>
+	</section>
+
+	<section id="y2023">
+		<h2>2023 <small>Movie websites</small></h2>
+		<ul class="teams">
+			<li><a href="2023/index.html"><span class="team">Team unknown</span><span class="topic">Apollo 13</span></a></li>
+		</ul>
+	</section>
+
+	<section id="y2024">
+		<h2>2024 <small>Movie websites</small></h2>
+		<ul class="teams">
+			<li><a href="2024/team-kung-fu-panda/index.html"><span class="team">Team Kung Fu Panda</span><span class="topic">Kung Fu Panda 4</span></a></li>
+		</ul>
+		<p class="docs"><a href="2024/team/Web%20Design%20Development%20Skills%20USA%20--%202024.pdf">Competition packet</a></p>
+	</section>
+
+	<section id="y2025">
+		<h2>2025 <small>Movie websites</small></h2>
+		<ul class="teams">
+			<li><a href="2025/Alex-Arwen/index.html"><span class="team">Alex &amp; Arwen</span><span class="topic">Harry Potter and the Chamber of Secrets</span></a></li>
+		</ul>
+	</section>
+
+</main>
+
+<footer>Sites are archived exactly as students submitted them.</footer>
+
+</body>
+</html>
