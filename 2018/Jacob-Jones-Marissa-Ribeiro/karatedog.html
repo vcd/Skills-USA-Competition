@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<title>
+Karate Dog
+</title>
+<center>
+<head>
+Karate Dog
+<style>
+body {
+	background-color: #80dfff;
+	}
+</style>
+
+</head>
+<body>
+
+<div id="grad1"></div>
+<p>
+<div id="player"></div>
+
+<script>
+
+var tag = document.createElement('script');
+tag.src = "https://www.youtube.com/iframe_api";
+var firstScriptTag = document.getElementsByTagName('script')[0];
+firstScriptTag.parentNode.insertBefore(tag,firstScriptTag);
+
+var player; 
+function onYouTubeIframeAPIReady() {
+		player = new YT.Player('player', {
+		height: '400',
+		width: '720',
+		videoId: 'noRSyXRCBUw',
+		events: {
+			'onReady': onPlayerReady,
+			'onStateChange': onPlayerStateChange
+			}
+			});
+			}
+			function onPlayerReady(event) {
+			event.target.playVideo();
+			}
+			
+			var done = false;
+			function onPlayerStateChange(event) { 
+			if (event.data == YT.PlayerState.Playing && !done) {
+			setTimeout(stopVideo, 6000);
+			done = true;
+			}
+		}
+		function stopVideo() {
+		player.stopVideo();
+		}
+		
+		
+		</script>
+</p>
+
+<div id="Summary" class="tabcontent">
+	<h3>Film Summary</h3>
+	<P>When LAPD computer expert Peter Fowler investigates the killing of an old man in Chinatown, he finds the only witness is his dog, Cho Cho. But Fowler soon discovers Cho Cho is the only dog in the world who can speak to humans... not only that, Cho Cho is an expert in martial arts. When they join forces to track down the mastermind behind the death of Cho Cho's master, it leads these unusual partners into uncovering a dangerous conspiracy which puts both of their lives in danger.</p>
+</div>
+<center>
+<table style="width:100%">
+	<tr>
+		<th>Cast</th>
+		<th>    </th>
+		<th>Role</th>
+	</tr>
+	
+	<tr>
+		<th>Jon Voight</th>
+		<th><img src="https://images-na.ssl-images-amazon.com/images/M/MV5BMTc2NTE3NDA3M15BMl5BanBnXkFtZTgwMDMyNTM1MjE@._V1_SY1000_CR0,0,696,1000_AL_.jpg" style="width:50px;height:75px;"></th>
+		<th>Hamilton Cage</th>
+	</tr>
+	
+	<tr>
+		<th>Simon Rex  </th>
+		<th> <img src="https://images-na.ssl-images-amazon.com/images/M/MV5BMTcyNzcwODQzOF5BMl5BanBnXkFtZTcwMjI5MzQ0MQ@@._V1_.jpg"style="width:50px;height:75px;"></th>
+		<th> Peter Fowler</th>
+	</tr>
+	<tr>
+		<th>Jaime Pressly </th>
+		<th><img src="https://images-na.ssl-images-amazon.com/images/M/MV5BMTg3NzAyMTkxMF5BMl5BanBnXkFtZTcwNDEyMjQ4Mg@@._V1_.jpg"style="width:50px;height:75px;"> </th>
+		<th> Ashley Wilkenson</th>
+	</tr>
+	<tr>
+		<th>Pat Morita </th>
+		<th><img src="https://images-na.ssl-images-amazon.com/images/M/MV5BODIyNzYwNjE4NV5BMl5BanBnXkFtZTcwNzA3MzQ3Mw@@._V1_.jpg"style="width:50px;height:75px;"> </th>
+		<th>Chin Li </th>
+	</tr>
+	<tr>
+		<th>Chevy Chase</th>
+		<th> <img src="https://images-na.ssl-images-amazon.com/images/M/MV5BMTMwNTY2ODA4OV5BMl5BanBnXkFtZTcwOTE1NjAxMw@@._V1_.jpg"style="width:50px;height:75px;"></th>
+		<th> Karate Dog(Cho Cho)</th>
+	</tr>
+</center>
+<div id="Dierector" class="tabcontent">
+<h3>Director</h3>
+<p>Bob Clark was born on August 5, 1939 in New Orleans, Louisiana, USA as Benjamin Clark. He was a director and writer, known for A Christmas Story (1983), Porky's (1981) and Murder by Decree (1979). </p>
+</div>	
+<div id="Studio Info" class="tabcontent">
+<h3>Studio Information</h3>
+<p>Crystal Sky Pictures was founded in 1977. It develops, finances and produces theatrical feature films. </p>
+</div>
+
+<p> </p>
+<center>
+<button onclick="window.location='https://www.fandango.com/search?q=karate+dog&mode=general';">Find tickets now!</button>
+<script>
+function visitPage(){
+window.location='https://www.fandango.com/search?q=karate+dog&mode=general';
+}
+</script>
+<p>
+</p>
+<img src="https://i.ytimg.com/vi/xDxbTz0cumo/hqdefault.jpg"></img>
+</center>
+</body>
+</center>
+
+
+
+</html>
+

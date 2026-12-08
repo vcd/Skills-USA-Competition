@@ -1,0 +1,264 @@
+* {
+    box-sizing: border-box;
+}
+.row:after {
+    content: "";
+    clear: both;
+    display: block;
+}
+[class*="col-"] {
+	/*Phone*/
+    float: left;
+	padding: 15px;
+}
+/*Phone*/
+body{background-color: black;
+}
+img{width: 100%;
+}
+a{text-decoration: none;
+	color: white;
+}
+a:hover{text-decoration: none;
+		color: grey;
+}
+hr{color: white;
+}
+p{color: white;
+text-align: center;
+font-family: arial;
+font-size: 2.5vw;
+transition: .5s ease;
+}
+p:hover{
+	color: grey;
+}
+@keyframes fade{
+	0% {opacity: 0;}
+	100% {opacity: 1;}
+}
+@keyframes fadeOut{
+	0% {opacity: 1;}
+	100% {opacity: 0;}
+}
+
+#BladeTitle{
+	width: 100%;
+	height: 100%;
+	background-color: black;
+	animation-name: fade;
+	animation-duration: 10s;
+}
+#Text{
+	font-size: 2vw;
+	font-family: sans-serif;
+	color: white;
+}
+.Over{
+	opacity:0;
+	font-size: 4vw;
+	font-family: verdana;
+    color: white;
+	animation-name: fadeOut;
+	animation-duration: 5s;
+}	
+.container {
+    position: relative;
+    text-align: center;
+    color: black;
+}
+
+/* Centered text */
+.centered {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+
+
+input{
+  display:none;
+}
+.lower label:hover{
+  cursor:pointer;
+}
+
+.overlay{
+	position: fixed;
+	width: 100%;
+	height: 100%;
+	top: 0;
+	left: 0;
+	background: rgba(0,0,0,0.9);
+}
+
+.overlay label{
+	width: 58px;
+	height:58px;
+	position: absolute;
+	right: 20px;
+	top: 20px;
+	background: url('https://tympanus.net/Development/FullscreenOverlayStyles/img/cross.png');
+	z-index: 100;
+  cursor:pointer;
+}
+
+.overlay nav {
+	text-align: center;
+	position: relative;
+	top: 50%;
+	height: 60%;
+	font-size: 54px;
+	-webkit-transform: translateY(-50%);
+	transform: translateY(-50%);
+}
+.lower~.overlay-hugeinc{
+	opacity: 0;
+	visibility: hidden;
+	-webkit-transition: opacity 0.5s, visibility 0s 0.5s;
+	transition: opacity 0.5s, visibility 0s 0.5s;
+}
+
+#op:checked~.overlay-hugeinc{
+	opacity: 1;
+	visibility: visible;
+	-webkit-transition: opacity 0.5s;
+	transition: opacity 0.5s;
+}
+
+
+#slideshow {
+  width: 100%;
+}
+
+#slideshow #slidewindow {
+  position: relative;
+  overflow: hidden;
+}
+
+#slideshow #slidewindow div {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  transition: transform .5s ease;
+}
+
+#slideshow #slidewindow div img {
+  display: block;
+  width: 100%;
+}
+
+/* Controls */
+
+#slideshow #controls {
+  text-align: center;
+  transition: all 200ms ease-in-out;
+}
+
+#slideshow #controls #next, #slideshow #controls #prev {
+  position: relative;
+  width: 48px;
+  height: 48px;
+  margin: 8px;
+  cursor: pointer;
+}
+
+#slideshow #controls #next {
+  float: right;
+}
+
+#slideshow #controls #prev {
+  float: left;
+}
+
+#slideshow #controls #next div, #slideshow #controls #prev div {
+  position: absolute;
+  pointer-events: none;
+  border-style: solid;
+  border-color: white;
+  border-width: 2px 2px 0 0;
+  content: '';
+  display: inline-block;
+  left: 18px;
+  top: 18px;
+  transform: rotate(45deg);
+  vertical-align: top;
+  width: 16px;
+  height: 16px;
+}
+
+#slideshow #controls #prev div {
+  transform: rotate(-135deg);
+}
+
+#slideshow #controls #dots {
+  margin: auto;
+  display: inline-block;
+  padding: 0;
+  list-style-type: none;
+  width: auto;
+}
+
+#slideshow #controls #dots li {
+  display: inline-block;
+  border: 2px solid white;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  cursor: pointer;
+  margin: 26px 4px;
+}
+
+#slideshow #controls #dots .active {
+  background: #4D4D4D;
+}
+
+#slideshow #controls #dots li:hover,
+#slideshow #controls #next:hover,
+#slideshow #controls #prev:hover {
+  transform: scale(1.125);
+}
+
+#slideshow #controls #dots li:active,
+#slideshow #controls #next:active,
+#slideshow #controls #prev:active {
+  transform: scale(1);
+}
+
+
+/*Tablet*/
+@media only screen and (min-width: 600px){
+	.col-m-1{width: 8.33%;}
+	.col-m-2 {width: 16.66%;}
+	.col-m-3 {width: 25%;}
+	.col-m-4 {width: 33.33%;}
+	.col-m-5 {width: 41.66%;}
+	.col-m-6 {width: 50%;}
+	.col-m-7 {width: 58.33%;}
+	.col-m-8 {width: 66.66%;}
+	.col-m-9 {width: 75%;}
+	.col-m-10 {width: 83.33%;}
+	.col-m-11 {width: 91.66%;}
+	.col-m-12 {width: 100%;}
+	
+	
+}
+
+/*Desktop*/ 
+@media screen and (min-width: 768px){
+	.col-1 {width: 8.33%;}
+	.col-2 {width: 16.66%;}
+	.col-3 {width: 25%;}
+	.col-4 {width: 33.33%;}
+	.col-5 {width: 41.66%;}
+	.col-6 {width: 50%;}
+	.col-7 {width: 58.33%;}
+	.col-8 {width: 66.66%;}
+	.col-9 {width: 75%;}
+	.col-10 {width: 83.33%;}
+	.col-11 {width: 91.66%;}
+	.col-12 {width: 100%;}
+	
+}

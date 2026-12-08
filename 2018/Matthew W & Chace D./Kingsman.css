@@ -1,0 +1,19 @@
+body{
+background-color: #170A00;
+}
+.left{
+	float: left;
+}
+.right{
+	float: right;
+}
+td{
+	font-family:monospace;
+	text-align: center;
+}
+h3{
+	font-family:futura, impact, helvetica, arial, sams-serif;
+}
+p{
+	font-family:monospace;
+}

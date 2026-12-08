@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="stylesheet" type="text/css" href="Skills2018.css">
+		<title>
+			Blade Runner
+		</title>
+	</head>
+	<script>
+			window.onload = function() {
+	  "use strict";
+	  //autoplay true=on, false=off
+	  var autoplay = false;
+
+	  //slideshow autoplay timing in ms
+	  var autoTime = 3000;
+
+	  //vars
+	  var tracker = 0,
+		slidewindow = document.querySelector("#slideshow #slidewindow"),
+		slides = document.querySelectorAll("#slideshow #slidewindow div"),
+		next = document.querySelector("#slideshow #controls #next"),
+		prev = document.querySelector("#slideshow #controls #prev"),
+		dots = document.querySelector("#slideshow #controls #dots"),
+		allDots = dots.getElementsByTagName("LI");
+
+	  //Attach click events to next and prev
+	  next.onclick = direction;
+	  prev.onclick = direction;
+
+	  //create a dot for each slide
+	  for (var i = 0; i < slides.length; i++) {
+		var dot = document.createElement("LI");
+		dot.id = i;
+		dots.appendChild(dot);
+		dot.onclick = direction;
+	  }
+
+	  //run function on resize
+	  window.onresize = updateAll;
+
+	  //invoke updateAll
+	  updateAll();
+
+	  //update slide and container sizes
+	  function updateAll() {
+		updateDots(tracker);
+
+		//set width of slidewindow to 100%
+		slidewindow.style.width = "100%";
+
+		//Get current width and height
+		var curWidth = slides[0].offsetWidth;
+		var curHeight = slides[0].offsetHeight;
+
+		//set current w/h of slidewindow to match slide
+		slidewindow.style.width = curWidth + "px";
+		slidewindow.style.height = curHeight + "px";
+
+		//set position of each slide
+		for (var i = 0; i < slides.length; i++) {
+		  console.log(slides[i].style.transform)
+		  slides[i].style.transform = "translateX(" + (i * curWidth + tracker * curWidth) + "px )";
+		}
+	  }
+
+	  function isNumber(obj) {
+		return !isNaN(parseFloat(obj));
+	  }
+
+	  //autoplay
+	  if (autoplay === true) {
+		setInterval(function() {
+		  if (tracker > 1 - slides.length) {
+			tracker -= 1;
+		  } else if (tracker === 1 - slides.length) {
+			tracker = 0;
+		  } else if (tracker < 0) {
+			tracker += 1;
+		  } else if (tracker === 0) {
+			tracker = -slides.length + 1;
+		  }
+		  updateAll();
+		}, autoTime);
+	  }
+
+	  function direction(eventObject) {
+		//get id from target
+		var idVal = eventObject.target.id;
+
+		if (idVal === "next" && tracker > 1 - slides.length) {
+		  tracker -= 1;
+		} else if (idVal === "next" && tracker === 1 - slides.length) {
+		  tracker = 0;
+		} else if (idVal === "prev" && tracker < 0) {
+		  tracker += 1;
+		} else if (idVal === "prev" && tracker === 0) {
+		  tracker = -slides.length + 1;
+		} else if (isNumber(idVal)) {
+		  tracker = -idVal;
+		}
+		updateAll();
+	  }
+
+	  //updateDots
+	  function updateDots(n) {
+		n *= -1;
+		for (var i = 0; i < allDots.length; i++) {
+		  allDots[i].className = "";
+		}
+		allDots[n].className = "active";
+	  }
+
+	  //swipe event listeners
+	  slidewindow.addEventListener("touchstart", handleTouchStart, false);
+	  slidewindow.addEventListener("touchmove", handleTouchMove, false);
+
+	  //swipe vars
+	  var xDown = null;
+	  var yDown = null;
+
+	  //swipe handleTouchStart
+	  function handleTouchStart(evt) {
+		xDown = evt.touches[0].clientX;
+		yDown = evt.touches[0].clientY;
+	  }
+
+	  //swipe handleTouchMove
+	  function handleTouchMove(evt) {
+		if (!xDown || !yDown) {
+		  return;
+		}
+
+		var xUp = evt.touches[0].clientX;
+		var yUp = evt.touches[0].clientY;
+
+		var xDiff = xDown - xUp;
+		var yDiff = yDown - yUp;
+
+		if (Math.abs(xDiff) > Math.abs(yDiff)) {
+		  /*determine most significant*/
+		  if (xDiff > 0) {
+			//swipe left - next
+			if (tracker > 1 - slides.length) {
+			  tracker -= 1;
+			} else if (tracker === 1 - slides.length) {
+			  tracker = 0;
+			}
+			updateAll();
+		  } else {
+			//swipe right - prev
+			if (tracker < 0) {
+			  tracker += 1;
+			} else if (tracker === 0) {
+			  tracker = -slides.length + 1;
+			}
+			updateAll();
+		  }
+		} else {
+		  if (yDiff > 0) {
+			//swipe up
+		  } else {
+			//swipe down
+		  }
+		}
+
+		/* reset values */
+		xDown = null;
+		yDown = null;
+	  }
+	};
+
+	</script>
+	<!--Body Start-->
+	<body>
+		<input type="checkbox" id="op"></input>
+		<div class="lower">
+		
+			<div class="row">
+				<div class="col-12">
+					<div class = "container">
+						<div id = "BladeTitle">
+							<img src="BladeRunnerTitle.jpeg">						
+						</div>
+						<div class = "centered">
+							<div class = "Over">Man Has Made His Match ... Now It's His Problem</div>
+						</div>
+					</div>
+					<hr>
+				</div>
+			</div>
+			
+			<div class="row">
+				<div class="col-6 col-m-6">
+					<label for="op"><p>View 4k Trailer</p></label>
+				</div>
+				<div class="col-6 col-m-6">
+					<a href="https://www.fandango.com/blade-runner-the-final-cut-2017-206083/movie-overview"><p>Buy Tickets</p></a>
+				</div>
+			</div>
+			
+			<div class="row">
+				<div class="col-2 col-m-1">
+				</div>
+				<div class="col-8 col-m-10">
+					<div id="Text">
+					Director Ridley Scott presents: Blade Runner. Los Angeles, 2019: Rick Deckard of the LAPD's Blade Runner unit prowls the steel & micro-chip jungle 
+					of the 21st century for assumed humanoids known as 'replicants'. Replicants were declared illegal after
+					a bloody mutiny on an Off-World Colony, and are to be terminated upon detection. Man's obsession with
+					creating a being equal to himself has back-fired.
+					</div>
+				</div>
+				<div class="col-2 col-m-1">
+				</div>
+			</div>
+			
+			<div class="row">
+				<div class="col-3 col-m-2">
+				</div>
+				<div class="col-6 col-m-8">
+					<section id="slideshow">
+					  <div id="slidewindow">
+						<div><img src="1.jpg"></div>
+						<div><img src="2.jpg"></div>
+						<div><img src="3.jpg"></div>
+						<div><img src="4.jpg"></div>
+						<div><img src="5.jpg"></div>
+						<div><img src="6.jpg"></div>
+					  </div>
+					  <div id="controls">
+						<a id="next">
+						  <div></div>
+						</a>
+						<ul id="dots"></ul>
+						<a id="prev">
+						  <div></div>
+						</a>
+					  </div>
+					</section>
+				</div>
+				<div class="col-3 col-m-2">
+				</div>
+			</div>
+			
+			<div class="row">
+				
+			</div>
+		</div>
+		<div class="overlay overlay-hugeinc">
+			<label for="op"></label>
+			<nav>
+				<iframe max-width="1120" max-height="630" width="100%" height="100%" src="https://www.youtube.com/embed/qoEyZoOTtss?rel=0&amp;showinfo=0" frameborder="0"
+				allow="autoplay; encrypted-media" allowfullscreen></iframe>
+			</nav>
+		</div>
+	</body>
+	<!--Body End-->
+</html>

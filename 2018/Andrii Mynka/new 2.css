@@ -1,0 +1,85 @@
+body {
+	font-family: calibri;
+}
+
+body { 
+	text-align: center;
+	background-color:#303030;
+	background-image: url("gods-not-dead-2.jpg");
+	background-attachment:fixed;
+}
+
+table.center {
+	border:3px solid black;
+	width:75%;
+	padding: 10px;
+	margin-left:auto;
+	margin-right:auto;
+	background-color:rgba(130, 130, 130, .8);
+}
+
+h1 {
+	font-size:600%;
+}
+
+tr {
+	border:3px solid black;
+}
+
+
+p {
+	font-size:120%;
+}
+
+h1.vert:hover {
+	color:white;
+}
+
+table.middle {
+	border:3px solid black;
+	border-top:0px;
+	border-bottom:0px;
+	width:75%;
+	padding: 10px;
+	margin-left:auto;
+	margin-right:auto;
+	background-color:rgba(117, 117, 117, .7);
+}
+
+a {
+	color: #a4060b;
+}
+a:hover {
+	color: #880407;
+}
+
+p.purch {
+	text-align:center;
+	font-size:200%;
+	color:#a4060b;
+	text-shadow:3px 3px 2px black;
+}
+table.middl {
+	border:3px solid black;
+	border-top:0px;
+	border-bottom:0px;
+	width:75%;
+	padding: 2px;
+	margin-left:auto;
+	margin-right:auto;
+	background-color:rgba(117, 117, 117, .7);
+	text-align:left;
+}
+img {
+	opacity: .7;
+	filter: alpha(opacity=70);
+}
+img:hover {
+	opacity:1;
+	filter: aplpha(opacity=100);
+}
+
+table.cast {
+	font-family:helvetica;
+}
+	
