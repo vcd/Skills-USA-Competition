@@ -1,0 +1,230 @@
+<!doctype html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta http-equiv="U-XA-Compatible" content="IE=edge">
+		<link href="main.css" rel="stylesheet" type="text/css">
+		<link href="https://fonts.googleapis.com/css?family=Titillium+Web:200" rel="stylesheet">
+			<script src="main.js"></script>
+			<script>
+				$(window).scroll(function() {
+
+				if ($(window).scrollTop() > 600) {
+					$('#navbar').addClass('sticky');
+				} else {
+					$('#navbar').removeClass('sticky');
+			}
+			});
+			
+			
+			function display(x){
+			var y = document.getElementById(x);
+			y.style.opacity=1.0;
+			}
+				
+			function displayDone(x){
+			var y = document.getElementById(x);
+			y.style.opacity=0;
+			}	
+			
+			
+			
+			function trailer(){
+				document.getElementById("about").style.width = "100%";
+				 document.getElementById("content").style.marginLeft = "100vh";
+			}
+			
+			function closeCal(){
+				 document.getElementById("about").style.width = "0";
+				document.getElementById("content").style.marginLeft = "0";
+			}
+			
+			function details(){
+				document.getElementById("gallery").style.width = "100%";
+				 document.getElementById("content").style.marginLeft = "100vh";
+			}
+			
+			function closeDet(){
+				 document.getElementById("gallery").style.width = "0";
+				document.getElementById("content").style.marginLeft = "0";
+			}
+			
+			function info(){
+				document.getElementById("info").style.width = "100%";
+				 document.getElementById("content").style.marginLeft = "100vh";
+			}
+			
+			function closeIn(){
+				 document.getElementById("info").style.width = "0";
+				document.getElementById("content").style.marginLeft = "0";
+			}
+		
+			</script>
+			
+	</head>
+	<body>
+		<div id="myNav" class="overlay">
+			<a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+			<div class="overlay-content">
+				<a href="#">About</a>
+				<a href="#">Gallery</a>
+				<a href="#">Information</a>
+				
+			</div>
+			
+		</div>
+		
+		
+		
+		
+		
+		
+		<nav>
+		<div id="navbar">
+		<a href="Main.html" class="icon"></a>
+		<span style="font-size:30px;cursor:pointer; margin-left:20px;" onclick="openNav()">&#9776;</span>
+		</div>
+		</nav>
+		
+		<header>
+			<div class="hero"> 
+				<div class="hero-title" id="img1" >
+					<img src="footlooseheading.png">
+				</div>
+			<div>
+		</header>
+		<content>
+			<div class="accordion">
+			  <ul>
+				<li>
+				  <div onclick="trailer()"> <a href="#">
+					<h2>Trailer</h2>
+					</a> </div>
+				</li>
+				<li>
+				  <div onclick="details()"> <a href="#">
+				   <h2>Gallery</h2>
+					</a> </div>
+				</li>
+				<li>
+				  <div onclick="info()"> <a href="#">
+					<h2>Information</h2>
+					</a> </div>
+				</li>
+			  </ul>
+			</div>
+		</content>
+		
+		
+		
+		<div id="about" class="sidenav">
+		<a href="javascript:void(0)" class="closebtn" onclick="closeCal()">&times;</a>
+		<div class="content">
+						
+			<div class="container">
+				<div class="zz-row">
+					<div id="section-1" class="column-1">
+						<iframe width="100%"  
+						height="315" src="https://www.youtube.com/embed/P4narQca4Oc" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+						</iframe>
+					</div>
+					<div id="section-2" class="column-2">
+						<h2>Details</h2>
+						<p>Release Date: February 17th, 1984 <br>
+						Production Co: Paramount Pictures, Phoenix Pictures, IndieProd Company Productions<br>
+						Run Time: 107 minutes 
+						</p>
+						<h2>Summary</h2>
+						<p>Classic tale of teenage rebellion and repression features a delightful combination of dance choreography and realistic and touching performances. When teenager Ren McCormack and his family move from big-city Chicago to a small Midwestern town, he's in for a real case of culture shock. Though he tries hard to fit in, the streetwise Ren can't quite believe he's living in a place where rock music and dancing are illegal. However, there is one small pleasure: Ariel Moore, a troubled but lovely blonde with a jealous boyfriend. And a Bible-thumping minister, who is responsible for keeping the town dance-free. Ren and his classmates want to do away with this ordinance, especially since the senior prom is around the corner, but only Ren has the courage to initiate a battle to abolish the outmoded ban and revitalize the spirit of the repressed townspeople.<a href="https://www.fandango.com/footloose-1984-228/movie-overview">Get Tickets Now ></a></p>
+					</div>
+				</div>
+			</div>
+				
+			</div>
+		</div>
+		
+		
+		
+		
+		<div id="gallery" class="sidenavdet">
+					<a href="javascript:void(0)" class="closebtn" onclick="closeDet()">&times;</a>
+					<div class="content">
+									
+						<div class="container">
+						<div class="photo">
+						<h2>GALLERY</h2>
+							
+							<div class="flex-grid">
+								
+												<div class="col">
+										<img src="angrydance.jpg">
+										<img src="bench.jpg">
+										<img src="confetti.jpg">
+									</div>
+									<div class="col">
+										<img src="willarddanceren.jpg">
+										<img src="staredown.jpg">
+										<img src="twocars.jpg">
+										<img src="prom2.jpg">
+										<img src="jump.jpg">
+										
+									</div>
+									<div class="col">
+										
+										<img src="dance.jpg">
+										<img src="dance2.jpg">
+										<img src="woody.jpg">
+										<img src="couple.jpg">
+										<img src="peop.jpg">
+									</div>
+						</div>
+					</div>
+					</div>
+							
+						</div>
+		</div>
+		
+		<div id="info" class="side">
+					<a href="javascript:void(0)" class="closebtn" onclick="closeIn()">&times;</a>
+					<div class="content">
+									
+						<div class="container">
+				<div class="zz-row">
+					<div id="section-2" class="column-2">
+						<h1>Information</h1>
+						<h2>Director</h2>
+						<p>Herbert Ross</p>
+						<h2>Cast</h2>
+						<p>Kevin Bacon (Ren McCormack)<br>
+							Lori Singer (Ariel Moore) <br>
+							John Lithgow (Reverend Shaw Moore) <br>
+							Dianne Wiest (Vi Moore) <br>
+							Chris Penn (Willard Hewitt) <br>
+							Sarah Jessica Parker (Rusty Rodriguez)<br>
+							John Laughlin (Woody)<br>
+							Elizabeth Gorcey (Wendy Jo)<br>
+							Frances Lee McCain (Ethel McCormack)<br> 
+							Jim Youngs (Chuck Cranston)<br>
+							Douglas Dirkson (Burlington Cranston)<br>
+							Lynne Marta (Lulu Warnicker)<br> 
+							Arthur Rosenberg (Wes Warnicker)<br>
+							Timothy Scott (Andy Beamis)<br>
+							Alan Haufrect (Coach Roger Dunbar)<br>
+							Linda MacEwen (Eleanor Dunbar)<br>
+							Kim Jensen (Edna)<br>
+						
+						
+						</p>
+						</div>
+				</div>
+			</div>
+							
+					</div>
+		</div>
+		
+		
+		<footer></footer>
+
+	</body>
+</html>

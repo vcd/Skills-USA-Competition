@@ -1,0 +1,34 @@
+body {
+		background-image: url("images/TheGate.jpg");
+		background-repeat: no-repeat;
+		background-size: cover;
+		
+		color: white;
+		
+}
+
+p {
+		font-size: 24px;
+}
+
+ul {
+		font-size: 24px;
+}
+
+.info {
+	float: left;
+	width: 33.33%;
+}
+
+iframe {
+	max-width: 50% !important;
+	max-height: 50% !important;
+}
+
+.video {
+	align-self: center;
+}
+
+#welcome {
+	font-size: 300%;
+}

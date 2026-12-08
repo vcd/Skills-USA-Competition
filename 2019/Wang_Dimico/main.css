@@ -1,0 +1,402 @@
+*{
+	box-sizing:border-box;
+}
+body, html{
+	margin: 0;
+	font-family:'Titillium Web';
+	color:white;
+	background-color:(3,56,96);
+}
+
+a{
+	text-decoration:none;
+	color: rgb(179,84,178);
+}
+
+h1{
+	color: rgb(179,84,178);
+}
+
+/**/
+.overlay{
+	height:100%;
+	width:100%;
+	display:none;
+	position:fixed;
+	z-index: 1;
+    top: 0;
+    left: 0;
+    background-color: rgba(0,0,0,1);
+}
+.overlay-content {
+    position: relative;
+    top: 15%;
+    width: 100%;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.overlay a {
+    padding: 8px;
+    text-decoration: none;
+    font-size: 36px;
+    color: #818181;
+    display: block;
+    transition: 0.3s;
+	font-family: sans-serif;
+	line-height:5rem;
+}
+
+.overlay a:hover, .overlay a:focus {
+    color: #f1f1f1;
+}
+
+.overlay .closebtn {
+   position: absolute;
+    top: 0;
+    left: 25px;
+    font-size: 72px;
+    margin-right: 50px;
+	padding-bottom: 50px;
+	color:white;
+	text-decoration:none;
+}
+
+@media screen and (max-height: 450px) {
+  .overlay a {font-size: 20px}
+  .overlay .closebtn {
+    font-size: 40px;
+    top: 15px;
+    right: 35px;
+  }
+}
+
+
+.hero{
+	background-image:linear-gradient(rgba(29, 97, 147, 0.5), rgba(29, 97, 147, 0.5)),url("https://media1.tenor.com/images/1395279d73736972d9b873e7fc25be9d/tenor.gif?itemid=3531079");
+	background-attachment:fixed;
+	background-position:center;
+	background-repeat:no-repeat;
+	background-size:cover;
+	min-height:500px;
+	
+}
+.hero-title{
+	text-align:center;
+	top:10%;
+	left:25%;
+	transform:translate(-25%, 25%);
+	position:absolute;
+	/*font-size: 2vw;*/
+	
+	
+}
+
+#about h2{
+ color: rgb(179,84,178);
+}
+#gallery h2{
+ color: rgb(179,84,178);
+}
+
+#navbar{
+		overflow: hidden;
+	  background-color: rgba(3,56,96,0.9);
+}
+.navbar a {
+  float: left;
+  display: block;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+.sticky {
+ position: fixed;
+  top: 0;
+  width: 100%;
+  background-color:rgb(255,255,255);
+}
+
+.sticky + .content {
+  padding-top: 60px;
+}
+
+/**/
+.accordion {
+  width: 100%;
+  max-width: 1080px;
+  height: 250px;
+  overflow: hidden;
+  margin: 50px auto;
+}
+
+.accordion ul {
+  width: 100%;
+  display: table;
+  table-layout: fixed;
+  margin: 0;
+  padding: 0;
+}
+
+.accordion ul li {
+  display: table-cell;
+  vertical-align: bottom;
+  position: relative;
+  width: 16.666%;
+  height: 250px;
+  background-repeat: no-repeat;
+  background-position: center center;
+  transition: all 500ms ease;
+}
+
+.accordion ul li div {
+  display: block;
+  overflow: hidden;
+  width: 100%;
+}
+
+.accordion ul li div a {
+  display: block;
+  height: 250px;
+  width: 100%;
+  position: relative;
+  z-index: 3;
+  vertical-align: bottom;
+  padding: 15px 20px;
+  box-sizing: border-box;
+  color: #fff;
+  text-decoration: none;
+  font-family: Open Sans, sans-serif;
+  transition: all 200ms ease;
+}
+
+.accordion ul li div a * {
+  opacity: 0;
+  margin: 0;
+  width: 100%;
+  text-overflow: ellipsis;
+  position: relative;
+  z-index: 5;
+  white-space: nowrap;
+  overflow: hidden;
+  -webkit-transform: translateX(-20px);
+  transform: translateX(-20px);
+  -webkit-transition: all 400ms ease;
+  transition: all 400ms ease;
+}
+
+.accordion ul li div a h2 {
+  font-family: Montserrat, sans-serif;
+  text-overflow: clip;
+  font-size: 24px;
+  text-transform: uppercase;
+  margin-bottom: 2px;
+  top: 160px;
+}
+
+.accordion ul li div a p {
+  top: 160px;
+  font-size: 13.5px;
+}
+
+
+.accordion ul li:nth-child(1) { background-image:url("nikes.jpeg");
+								background-size:cover;}
+
+.accordion ul li:nth-child(2) { background-image:url("pinkheels.jpg");
+								background-size:cover;}
+
+.accordion ul li:nth-child(3) { background-image:url("heels.png");
+								background-size:cover;}
+
+
+
+.accordion ul:hover li { width: 8%; }
+
+.accordion ul:hover li:hover { width: 60%; }
+
+.accordion ul:hover li:hover a { background: rgba(0, 0, 0, 0.4); }
+
+.accordion ul:hover li:hover a * {
+  opacity: 1;
+  -webkit-transform: translateX(0);
+  transform: translateX(0);
+}
+
+
+
+.sidenav{
+	height:100%;
+	width:0;
+	position:fixed;
+	z-index:2;
+	top: 0;
+    left: 0;
+    background-color: rgb(3,56,96);
+    overflow-x: hidden;
+    transition: 0.5s;
+    padding-top: 60px;
+}
+
+.sidenavdet{
+	height:100%;
+	width:0;
+	position:fixed;
+	z-index:1;
+	top: 0;
+    right: 0;
+    background-color: rgb(3,56,96);
+    overflow-x: hidden;
+    transition: 0.5s;
+    padding-top: 60px;
+}
+.side{
+	height:100%;
+	width:0%;
+	position:fixed;
+	z-index:1;
+	top: 0;
+    right: 0;
+    background-color: rgb(3,56,96);
+    overflow-x: hidden;
+    transition: 0.5s;
+    padding-top: 60px;
+}
+
+
+.sidenav .closebtn {
+    position: absolute;
+    top: 0;
+    right: 25px;
+    font-size: 72px;
+    margin-left: 50px;
+	color:white;
+	text-decoration:none;
+}
+.sidenavdet .closebtn {
+    position: absolute;
+    top: 0;
+    left: 25px;
+    font-size: 72px;
+    margin-right: 50px;
+	color:white;
+	text-decoration:none;
+}
+.side .closebtn {
+    position: absolute;
+    top: 0;
+    left: 25px;
+    font-size: 72px;
+    margin-right: 50px;
+	color:white;
+	text-decoration:none;
+}
+
+
+
+
+.container{
+	width:100%;
+	margin:0;
+}
+
+/* this here clears floating */
+.zz-row:after{
+		content:"";
+		display:table;
+		clear:both;
+}
+
+.column-1{
+	float:left;
+	width:100%;
+	top:50%;
+	
+	
+}
+.column-2{
+	float:left;
+	width:100%;
+	padding:20px;
+}
+
+
+#section-1{
+	background-color:black;
+	padding:20px;
+			
+}
+iframe{
+	height:518px;
+}
+
+
+@media screen and (max-width: 600px) {
+
+.accordion { height: auto; }
+
+.accordion ul li,
+.accordion ul li:hover,
+.accordion ul:hover li,
+.accordion ul:hover li:hover {
+  position: relative;
+  display: table;
+  table-layout: fixed;
+  width: 100%;
+  -webkit-transition: none;
+  transition: none;
+}
+
+}
+
+.photo{
+	text-align:center;
+}
+.flex-grid{
+	display:flex;
+	flex-wrap: wrap;
+	flex-direction:row;
+	align-items:flex-start;
+	height:100%;
+	
+}
+.col{
+	width:33.33333%;
+	padding:0 5px;
+}
+
+.col img{
+	width:100%;
+}
+
+
+@media screen and (max-width:1000px)
+{
+	.hero-title img{
+		width:315px;
+	} 
+	iframe{
+		height:315px;
+	}
+	#section-2{
+		height:315px;
+	}
+	
+	.column-1, .column-2{
+		width:100%;
+		text-align:center;
+	}
+	
+	
+	.col{
+		width:100%;
+	}
+}
+
+
+
+
+
+

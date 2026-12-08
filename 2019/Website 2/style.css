@@ -1,0 +1,25 @@
+body {
+	background-image: url("http://gortoncenter.org/wp-content/uploads/2018/05/The-Martian.jpg");
+	background-repeat: no-repeat;
+}
+p {
+	color: white;
+	font-size: 25px;
+}
+h1 {
+	color: #ff3300;
+	Font-size: 45px;
+}
+a {
+	color: Lightgrey;
+}
+#logo {
+	margin-right: 1200px;
+}
+#title {
+	font-style: oblique;
+}
+#MarkW {
+	margin-left: 1200px;
+	margin-top: -750px;
+}
