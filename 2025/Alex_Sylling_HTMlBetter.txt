@@ -1,0 +1,99 @@
+index.html:
+----------
+<title>Harry Potter</title>
+
+<link rel="stylesheet" type="text/css" href="styles.css" /> 
+<script src="myscripts.js"></script>
+
+<html>
+    <body>
+        <h1 class="title">Harry Potter and the Chamber of Secrets</h1>
+     
+         <!–– Trailer -->
+        <button onclick="location.href='https://www.youtube.com/watch?v=jBltxS8HfQ4'" type="button">
+         Trailer</button>
+         
+         <!–– Tickets -->
+        <button onclick="location.href='https://www.fandango.com/harry-potter-and-the-chamber-of-secrets-fathom-2025-238757/movie-overview'" type="button">
+         Tickets</button>
+         
+         <!–– ratings -->
+        <button onclick="location.href='https://www.imdb.com/title/tt0295297/?ref_=nv_sr_srsg_8_tt_8_nm_0_in_0_q_harry%2520pott'" type="button">
+         ratings</button>
+         
+         <br>
+         <br>
+         
+         <!-- Streaming -->
+         <button onclick="location.href='https://www.peacocktv.com/watch-online/movies/kids/harry-potter-and-the-chamber-of-secrets/457e3ce9-6274-3200-a4c9-88372d92f5cd'" type="button">
+         peacock</button>
+         
+         <button onclick="location.href='https://www.max.com/movies/48674b82-9076-4080-a40c-379efad5eb89?utm_source=universal_search'" type="button">
+         MAX</button>
+         
+         <button onclick="location.href='https://www.youtube.com/attribution_link?utm_campaign=ytcore&yt_product=ytalc&yt_goal=acq&utm_source=int&utm_medium=gs&utm_content=ump&yt_campaign_id=ytalc22&c=ytcore-ytalc-acq-int-gs-ump-ytalc22&utm_term=video&u=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DXzivyrBb4r4'" type="button">
+         youtube</button>
+         
+         <button onclick="location.href='https://www.hulu.com/watch/4e6f8c75-d63f-48cc-8314-1862f524e08e'" type="button">
+         hulu</button>
+         
+         <button onclick="location.href='https://therokuchannel.roku.com/watch/11a6c8d63ef4531c846728fc50b4b658?source=google'" type="button">
+         roku</button>
+         
+         <button onclick="location.href=''" type="button">
+         </button>
+         
+         <button onclick="location.href='https://www.peacocktv.com/watch-online/movies/kids/harry-potter-and-the-chamber-of-secrets/457e3ce9-6274-3200-a4c9-88372d92f5cd'" type="button">
+         peacock</button>
+         
+         <button onclick="location.href='https://www.peacocktv.com/watch-online/movies/kids/harry-potter-and-the-chamber-of-secrets/457e3ce9-6274-3200-a4c9-88372d92f5cd'" type="button">
+         peacock</button>
+         
+         <button onclick="location.href='https://www.peacocktv.com/watch-online/movies/kids/harry-potter-and-the-chamber-of-secrets/457e3ce9-6274-3200-a4c9-88372d92f5cd'" type="button">
+         peacock</button>
+         
+         
+         
+         
+         
+         
+         
+    </body>
+</html>
+
+links.txt:
+---------
+Trailer:
+https://www.youtube.com/watch?v=jBltxS8HfQ4
+
+tickets: 
+https://www.fandango.com/harry-potter-and-the-chamber-of-secrets-fathom-2025-238757/movie-overview
+
+imdb discripshon:
+https://www.imdb.com/title/tt0295297/?ref_=nv_sr_srsg_8_tt_8_nm_0_in_0_q_harry%2520pott
+
+star rating:
+4.7
+
+Links to were to wach:
+https://www.peacocktv.com/watch-online/movies/kids/harry-potter-and-the-chamber-of-secrets/457e3ce9-6274-3200-a4c9-88372d92f5cd
+https://www.max.com/movies/48674b82-9076-4080-a40c-379efad5eb89?utm_source=universal_search
+https://www.youtube.com/attribution_link?utm_campaign=ytcore&yt_product=ytalc&yt_goal=acq&utm_source=int&utm_medium=gs&utm_content=ump&yt_campaign_id=ytalc22&c=ytcore-ytalc-acq-int-gs-ump-ytalc22&utm_term=video&u=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DXzivyrBb4r4
+https://www.hulu.com/watch/4e6f8c75-d63f-48cc-8314-1862f524e08e
+https://therokuchannel.roku.com/watch/11a6c8d63ef4531c846728fc50b4b658?source=google
+https://www.amazon.com/gp/video/detail/amzn1.dv.gti.cca9f676-f728-62fb-c3ed-910fb3c49262?autoplay=0&ref_=atv_cf_strg_wb
+https://tv.apple.com/us/movie/harry-potter-and-the-chamber-of-secrets/umc.cmc.69sq804vqp3dy39oxiajnr3ux?action=play
+https://athome.fandango.com/content/browse/details/Harry-Potter-and-the-Chamber-of-Secrets/10323?cmp=OrganicSearch~Vudu~GoogleWatch
+
+script.js:
+---------
+
+
+styles.css:
+----------
+.title {
+    color: green;
+}
+
+<a href="https://google.com" class="TB">Go to Google</a>
+
